@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="s2Bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCEFD7" />
+      <stop offset="60%" stop-color="#E7C99C" />
+      <stop offset="100%" stop-color="#B98758" />
+    </linearGradient>
+    <linearGradient id="s2Gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7E5BA" />
+      <stop offset="100%" stop-color="#9A7036" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#s2Bg)" />
+
+  <!-- Repeating Perspective Mughal Colonnade Arches -->
+  <g stroke="#8B5E38" stroke-width="2" fill="#FBF3E4" fill-opacity="0.35">
+    <path d="M100 560 L100 180 C100 115, 210 105, 250 70 C290 105, 400 115, 400 180 L400 560 Z" />
+    <path d="M400 560 L400 180 C400 115, 510 105, 550 70 C590 105, 700 115, 700 180 L700 560 Z" />
+  </g>
+  <rect x="0" y="475" width="800" height="125" fill="#9E6E46" opacity="0.28" />
+
+  <!-- Couple Walking Hand-in-Hand Silhouette -->
+  <g transform="translate(400, 290)">
+    <!-- Groom -->
+    <circle cx="-24" cy="-35" r="14" fill="#4E212B" />
+    <path d="M-40 -10 C-44 45, -44 125, -46 185 L-4 185 L-8 -10 Z" fill="#F8EFE0" stroke="url(#s2Gold)" stroke-width="1.5" />
+    <!-- Bride -->
+    <circle cx="24" cy="-24" r="13" fill="#4E212B" />
+    <path d="M8 -2 C-2 55, -10 135, -16 185 L58 185 C46 125, 36 55, 32 -2 Z" fill="#651D32" stroke="url(#s2Gold)" stroke-width="1.5" />
+    <!-- Joined Hands -->
+    <path d="M-8 38 Q8 48 16 42" stroke="#4E212B" stroke-width="6" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="s3Sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221024" />
+      <stop offset="52%" stop-color="#6A2942" />
+      <stop offset="80%" stop-color="#D78862" />
+      <stop offset="100%" stop-color="#F6CE8F" />
+    </linearGradient>
+    <linearGradient id="s3Lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A2034" />
+      <stop offset="100%" stop-color="#1E0C17" />
+    </linearGradient>
+    <linearGradient id="s3Gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCEAB8" />
+      <stop offset="100%" stop-color="#B07D3A" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="390" fill="url(#s3Sky)" />
+  <rect x="0" y="390" width="800" height="210" fill="url(#s3Lake)" />
+
+  <!-- Distant Palace Pavilion Across Lake -->
+  <g fill="#2A0F1D" opacity="0.72">
+    <rect x="490" y="318" width="210" height="72" />
+    <path d="M545 318 C545 275, 580 260, 595 250 C610 260, 645 275, 645 318 Z" />
+    <path d="M500 318 C500 294, 520 284, 528 280 C536 284, 556 294, 556 318 Z" />
+  </g>
+
+  <!-- Marble Terrace & Chhatri Framing Left -->
+  <rect x="65" y="388" width="375" height="28" fill="#E8D5B7" stroke="url(#s3Gold)" stroke-width="1.4" />
+  <rect x="92" y="135" width="16" height="255" fill="#DFC6A1" />
+  <path d="M72 135 C110 85, 195 75, 255 58 C315 75, 390 85, 425 135 Z" fill="#5A1A30" stroke="url(#s3Gold)" stroke-width="1.8" />
+
+  <!-- Proposal Silhouette -->
+  <g transform="translate(240, 260)" fill="#220A12">
+    <!-- Kneeling Groom -->
+    <circle cx="-26" cy="48" r="12" />
+    <path d="M-38 62 L-16 62 L-14 128 L-48 128 Z" />
+    <path d="M-18 72 L12 64" stroke="#220A12" stroke-width="7" stroke-linecap="round" />
+    <!-- Standing Bride -->
+    <circle cx="34" cy="14" r="12" />
+    <path d="M22 28 C14 70, 8 106, 4 128 L64 128 C58 100, 48 64, 44 28 Z" />
+  </g>
+
+  <!-- Floating Glowing Diyas on Lake Water -->
+  <g fill="#FFE28A">
+    <ellipse cx="480" cy="450" rx="14" ry="3" opacity="0.4" /><circle cx="480" cy="445" r="3.5" />
+    <ellipse cx="565" cy="490" rx="16" ry="3.5" opacity="0.4" /><circle cx="565" cy="485" r="4" />
+    <ellipse cx="640" cy="442" rx="12" ry="2.5" opacity="0.4" /><circle cx="640" cy="437" r="3" />
+    <ellipse cx="380" cy="520" rx="18" ry="4" opacity="0.4" /><circle cx="380" cy="514" r="4" />
+  </g>
+</svg>
